@@ -1,18 +1,12 @@
 # JRA historical race data
 
-This repository covers the JRA annual data files for **1998–2025**.
+The comparison-ready period is **1998–2025**. JRA collection has a completed job for every race in this range. NAR's full historical coverage is not established before 1998, so earlier years are outside the JRA/NAR comparison set.
 
-The selected span is the overlap used for JRA/NAR comparisons. JRA collection is complete for every year in this range. NAR's historical coverage before 1998 is not established as complete, so earlier annual exports are excluded from this comparison set.
+## Repository contents
 
-## Files
-
-- `coverage.csv`: yearly JRA race-job totals and completion state.
-- Annual workbooks are `YYYY年_JRA.xlsx` (1998–2025).
+- `coverage.csv`: yearly count of completed JRA race jobs.
+- The annual workbooks (`YYYY年_JRA.xlsx`) for 1998–2025 are maintained in the local project folder and have not yet been added to this repository.
 
 ## Coverage notes
 
-- JRA race records are collected from the source pages and retained in the local project database with their source material.
-- Race outcomes marked cancelled or void are counted separately from completed races.
-- The coverage counts describe registered race jobs; they do not imply that every field in every record is populated.
-- The annual Excel files are generated from the local project database.
-
+The yearly counts come from the local project's `jobs` table and mean the race job reached `done`. This does not guarantee every optional field in every runner record is populated. The local project database and saved source material remain the detailed source for regenerating the annual workbooks.
